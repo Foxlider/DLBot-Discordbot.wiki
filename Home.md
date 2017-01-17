@@ -1,4 +1,4 @@
-#DL Bot Wiki#
+#[DL Bot Wiki](https://github.com/Foxlider/DLBot-Discordbot/wiki/)#
 
 Welcome to the DLBot-Discordbot wiki!
 
