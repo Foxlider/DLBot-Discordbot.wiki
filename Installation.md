@@ -8,3 +8,6 @@ I recommand pyzo IDE with the bot.
     python -m pip install PyNaCl
     python -m pip install discord.py[voice]
     git pull [...]
+
+You will also need feedparser library for the GalNet RSS feed to work.
+Just type `python -m pip install feedparser`
